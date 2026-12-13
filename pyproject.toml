@@ -1,0 +1,63 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clinical-roc-dca"
+version = "1.0.0"
+description = "Empirical ROC, exact DeLong inference, reclassification and decision curve analysis"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "clinical-roc-dca contributors" }]
+keywords = [
+    "roc",
+    "auc",
+    "delong",
+    "decision curve analysis",
+    "net benefit",
+    "nri",
+    "idi",
+    "biostatistics",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+    "Typing :: Typed",
+]
+dependencies = ["numpy>=1.22"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4", "build>=1.0", "twine>=4.0"]
+
+[project.scripts]
+clinical-roc-dca = "clinical_roc_dca.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/871922384/clinical-roc-dca-auc-cli"
+Repository = "https://github.com/871922384/clinical-roc-dca-auc-cli"
+Issues = "https://github.com/871922384/clinical-roc-dca-auc-cli/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+clinical_roc_dca = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = [
+    "r: parity tests that require an R installation",
+    "slow: comparatively slow tests",
+]
+
+[tool.coverage.run]
+source = ["clinical_roc_dca"]

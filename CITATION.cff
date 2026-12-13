@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "clinical-roc-dca: ROC, DeLong inference, reclassification and decision curve analysis"
+abstract: >-
+  A dependency-light Python package and command-line tool for empirical ROC
+  curves, trapezoidal AUC, exact DeLong variance and confidence intervals,
+  paired and unpaired DeLong tests, optimal cut-offs, continuous and
+  categorical NRI/IDI, decision curve analysis and two-panel SVG reporting.
+version: 1.0.0
+date-released: 2026-12-13
+license: MIT
+type: software
+authors:
+  - name: "clinical-roc-dca contributors"
+repository-code: "https://github.com/871922384/clinical-roc-dca-auc-cli"
+url: "https://github.com/871922384/clinical-roc-dca-auc-cli"
+keywords:
+  - ROC
+  - AUC
+  - DeLong
+  - decision curve analysis
+  - net benefit
+  - net reclassification improvement
+  - integrated discrimination improvement
+  - biostatistics
